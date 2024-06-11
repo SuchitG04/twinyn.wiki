@@ -18,4 +18,4 @@ Each request is logged into a time-series DB, with actions being taken after pas
 
 ### Data Analysis
 
-- Easily get insights from request logs, understand consumer behavior, and more!
+Easily get insights from request logs, understand consumer behavior, and more!
