@@ -1,0 +1,1 @@
+- make class properties read only
