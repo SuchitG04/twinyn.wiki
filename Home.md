@@ -18,4 +18,8 @@ Each request is logged into a time-series DB, with actions being taken after pas
 
 ### Data Analysis
 
-Easily get insights from request logs, understand consumer behavior, and more!
+An insightful dashboard containing:
+- Requests deets like top requests by IPs, countries, cities, endpoints, devices, etc.
+- Interactive charts for the above.
+- 2nd order derived insights from the previous point's data.
+- An interface to generate a report based on a prompt by the user to understand more about the state of the system.
